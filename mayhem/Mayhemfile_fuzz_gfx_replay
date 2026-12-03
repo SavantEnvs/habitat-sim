@@ -1,0 +1,10 @@
+project: savantenvs/habitat-sim
+target: fuzz_gfx_replay
+
+cmds:
+  - cmd: /mayhem/fuzz_gfx_replay
+    libfuzzer: true
+    timeout: 5
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_gfx_replay/testsuite

@@ -1,0 +1,10 @@
+project: savantenvs/habitat-sim
+target: fuzz_semantic_json
+
+cmds:
+  - cmd: /mayhem/fuzz_semantic_json
+    libfuzzer: true
+    timeout: 5
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_semantic_json/testsuite

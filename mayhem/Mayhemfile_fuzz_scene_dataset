@@ -1,0 +1,10 @@
+project: savantenvs/habitat-sim
+target: fuzz_scene_dataset
+
+cmds:
+  - cmd: /mayhem/fuzz_scene_dataset
+    libfuzzer: true
+    timeout: 5
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_scene_dataset/testsuite

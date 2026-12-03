@@ -1,0 +1,4 @@
+HM3D Semantic Annotations
+1,FF0000,"chair",0
+2,00FF00,"table, wooden",0
+3,0000ff,"door",1

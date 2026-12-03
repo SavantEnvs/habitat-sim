@@ -1,0 +1,7 @@
+{"keyframes":[{"loads":[{"type":1,"filepath":"/etc/hostname","frame":{"up":[0,1,0],"front":[0,0,-1],"origin":[0,0,0]},"virtualUnitToMeters":1.0,"forceFlatShading":false,"splitInstanceMesh":true}],
+"creations":[{"instanceKey":1,"creation":{"filepath":"/etc/hostname","scale":[1,1,1],"isStatic":false,"isRGBD":true,"isSemantic":false,"lightSetupKey":"","rigId":-1}},
+{"instanceKey":2,"creation":{"filepath":"missing/asset.glb","scale":[2,2,2],"isStatic":true,"isRGBD":true,"isSemantic":true,"lightSetupKey":"","rigId":-1}}],
+"stateUpdates":[{"instanceKey":1,"state":{"absTransform":{"translation":[1,2,3],"rotation":[1,0,0,0]}}}],
+"metadata":[{"instanceKey":1,"metadata":{"objectId":3,"semanticId":4}}],
+"userTransforms":[{"name":"agent","transform":{"translation":[0,0,1],"rotation":[1,0,0,0]}}]},
+{"stateUpdates":[{"instanceKey":1,"state":{"absTransform":{"translation":[4,5,6],"rotation":[0,1,0,0]}}}],"deletions":[1,2],"lightsChanged":true,"lights":[{"vector":[0,1,0,0],"color":[1,1,1],"model":0}]}]}

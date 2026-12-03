@@ -1,0 +1,12 @@
+project: savantenvs/habitat-sim
+target: fuzz_urdf
+
+cmds:
+  - cmd: /mayhem/fuzz_urdf
+    libfuzzer: true
+    timeout: 5
+    # largest seed (amass_male.urdf) is 23249 bytes; the 8192-byte default would truncate it
+    max_length: 65536
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_urdf/testsuite

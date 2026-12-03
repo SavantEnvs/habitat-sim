@@ -1,0 +1,10 @@
+project: savantenvs/habitat-sim
+target: fuzz_attributes_config
+
+cmds:
+  - cmd: /mayhem/fuzz_attributes_config
+    libfuzzer: true
+    timeout: 5
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_attributes_config/testsuite

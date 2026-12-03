@@ -1,0 +1,10 @@
+project: savantenvs/habitat-sim
+target: fuzz_mp3d_house
+
+cmds:
+  - cmd: /mayhem/fuzz_mp3d_house
+    libfuzzer: true
+    timeout: 5
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_mp3d_house/testsuite

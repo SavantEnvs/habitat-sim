@@ -1,0 +1,1 @@
+{"classes":[{"id":1,"name":"chair"},{"id":2,"name":"table"}],"objects":[{"id":0,"class_id":1,"oriented_bbox":{"abb":{"center":[1,0,1],"sizes":[1,1,1]},"orientation":{"translation":[0,0,0],"rotation":[0,0,0,1]}}}]}
